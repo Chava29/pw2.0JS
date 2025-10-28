@@ -65,3 +65,10 @@ div {
     margin-right: 3em;
     line-height: 1.5em;
 }
+img {
+  width: 100%;  /* O puedes poner un tamaño específico como 'width: 300px;' */
+  max-width: 400px;  /* Limita el tamaño máximo de la imagen */
+  height: auto;  /* Mantiene la proporción de la imagen */
+}
+ 
+hola soy salvador y me gusta mucho jennferrrrrrrrrrrrrrrrrrr
