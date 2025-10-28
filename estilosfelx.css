@@ -1,0 +1,34 @@
+@charset "UTF=8";
+
+div{
+	border:#CC3366 medium solid;
+	padding: 5px;
+}
+
+#N1{
+	height: 600px;
+	width: 1000px;
+	display: -webkit-flex;
+	-webkit-flex-direction: row;
+}
+#N2a{
+	-webkit-flex:1;
+}
+#N2b{
+	-webkit-flex:1;
+}
+#N2c{
+	display: -webkit-flex;
+	-webkit-flex:1;
+	-webkit-flex-direction: column;
+}
+#N3a{
+	-webkit-flex:1;
+}
+#N3b{
+	-webkit-flex:1;
+}
+#N3c{
+	-webkit-flex:1;
+}
+

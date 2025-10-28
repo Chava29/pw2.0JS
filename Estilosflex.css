@@ -1,0 +1,67 @@
+@charset "UTF-8";
+
+/* ======= Estilos generales ======= */
+div {
+    border: #CC3366 medium solid;
+    padding: 5px;
+}
+
+/* ======= Contenedor principal ======= */
+#N1 {
+    height: 600px;
+    width: 1000px;
+    display: -webkit-flex;
+    -webkit-flex-direction: row;
+}
+
+/* ======= Secciones internas ======= */
+#N2a {
+    -webkit-flex: 1;
+}
+
+#N2b {
+    -webkit-flex: 1;
+}
+
+#N2c {
+    -webkit-flex: 1;
+    display: -webkit-flex;
+    -webkit-flex-direction: column;
+}
+
+/* ======= Subsecciones ======= */
+#N3a {
+    -webkit-flex: 1;
+}
+
+#N3b {
+    -webkit-flex: 1;
+}
+
+/* ======= Sobre Contxita - Home ======= */
+#sobreContxita img {
+    margin: 10px;
+    float: left;
+    box-shadow: 0 0 10px #360;
+    border-radius: .5em;
+    -webkit-box-reflect: right 10px -webkit-gradient(linear, right center, left center, from(white), to(transparent));
+}
+
+/* ======= Contenedor de texto ======= */
+#sobreContxita aside {
+    width: 770px;
+    height: 226px;
+    margin: 10px 10px 10px 0px;
+    float: left;
+    box-shadow: 0 0 10px #360;
+    border-radius: .5em;
+    background: -webkit-radial-gradient(50% 50%, 800px 180px, #99CC99, #99CC00);
+}
+
+/* ======= Texto dentro del aside ======= */
+#sobreContxita blockquote {
+    margin-top: 3em;
+    margin-left: 10em;
+    margin-right: 3em;
+    line-height: 1.5em;
+}
